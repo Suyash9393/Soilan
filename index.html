@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Konkan Crop Recommendation</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="logo">🌿 Agro Advisor</div>
+    <ul class="nav-links">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#form">Soil Analysis</a></li>
+      <li><a href="#crops">Crops Info</a></li>
+      <li><a href="#about">About</a></li>
+    </ul>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero" id="home">
+    <h1>Soil Nutrients Analysis & Automated Recommendation</h1>
+    <p>Smart Farming for Konkan Region – Data Driven Insights for Better Yield</p>
+  </section>
+
+  <!-- Form Section -->
+  <section class="form-section" id="form">
+    <h2>Enter Soil Parameters</h2>
+    <form id="soilForm">
+      <label>Nitrogen (N): <input type="number" id="nitrogen" required></label>
+      <label>Phosphorus (P): <input type="number" id="phosphorus" required></label>
+      <label>Potassium (K): <input type="number" id="potassium" required></label>
+      <label>pH Level: <input type="number" step="0.1" id="ph" required></label>
+      <label>Moisture (%): <input type="number" id="moisture" required></label>
+      <label>Temperature (°C): <input type="number" id="temperature" required></label>
+      <button type="submit">Get Recommendation</button>
+    </form>
+  </section>
+
+  <!-- Recommendation Result -->
+  <section class="result-section">
+    <h2>Recommendation</h2>
+    <div class="result-flex">
+      <div id="result">
+        <p>Submit soil data to get recommendations.</p>
+      </div>
+      <div class="chart-container">
+        <canvas id="soilChart"></canvas>
+      </div>
+    </div>
+  </section>
+
+  <!-- Crops Info Section -->
+  <section class="crops-section" id="crops">
+    <h2>Konkan Region Crops</h2>
+    <div class="crop-grid" id="cropGrid">
+      <!-- JS will load crop cards here -->
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section class="about-section" id="about">
+    <h2>About Project</h2>
+    <p>
+      This project uses soil nutrients (NPK, pH, moisture, temperature) to suggest suitable crops for the Konkan region.
+      It also provides fertilizer recommendations for sustainable farming. Built by 
+      <strong>Suyash Morye & Team</strong> under guidance of <strong>Prof. S.D. Mainkar</strong>.
+    </p>
+  </section>
+
+  <footer>
+    <p>© 2025 Agro Advisor | All Rights Reserved</p>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
